@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+input, button {
+  margin: 5px 0;
+  padding: 8px;
+  width: 250px;
+  display: block;
+}
+
+button {
+  background: #22c55e;
+  border: none;
+  cursor: pointer;
+}
+
+pre {
+  background: #020617;
+  padding: 10px;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Glaucoma Detection</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Glaucoma Detection System</h2>
+
+<div id="auth">
+  <h3>Signup</h3>
+  <input id="s_name" placeholder="Name">
+  <input id="s_email" placeholder="Email">
+  <input id="s_mobile" placeholder="Mobile">
+  <input id="s_dob" type="date">
+  <input id="s_password" type="password" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+
+  <h3>Login</h3>
+  <input id="l_email" placeholder="Email">
+  <input id="l_password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<hr>
+
+<div id="app" style="display:none;">
+  <h3>Upload Eye Image</h3>
+  <input type="file" id="image">
+  <button onclick="predict()">Predict</button>
+
+  <p id="result"></p>
+
+  <h3>Prediction History</h3>
+  <button onclick="getHistory()">Load History</button>
+  <pre id="history"></pre>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
+
+
